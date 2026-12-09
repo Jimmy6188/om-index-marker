@@ -1,0 +1,10 @@
+{
+  "_readme": "索引条目清单。entries[].text 必须是标题行的完整文字（与 PDF 文本层一致，允许空格差异）；page 为印刷页码（可为 'i' 等罗马数字，此时改用 pdfPage 直接给 PDF 页序）；pdfPage 优先于 page。offset 填 'auto' 由脚本从页脚数字自动识别，也可写死整数。",
+  "offset": "auto",
+  "entries": [
+    { "text": "致顾客", "page": "i", "pdfPage": 3 },
+    { "text": "第1章 行驶安全", "page": 1 },
+    { "text": "1.1 安全指南", "page": 1 },
+    { "text": "1.2 骑行装备", "page": 1 }
+  ]
+}
